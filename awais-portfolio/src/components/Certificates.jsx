@@ -172,6 +172,45 @@ const certificates = [
     skills: ['Machine Learning', 'NVIDIA', 'Model Training'],
     file: '/certificates/Fandamentail of ML (NIVIDIA).pdf',
     url: 'https://coursera.org/verify/TJFHOURJEHVS'
+  },
+  {
+    id: 'safex-solutions-machine-learning-internship',
+    title: 'Skills Development Internship: Machine Learning',
+    issuer: 'SafeX Solutions',
+    category: 'Internship',
+    date: 'Oct 15, 2026',
+    credentialId: '112qRm8@#51!6v^TD$%',
+    summary:
+      'Completed a remote Skills Development Internship Program in Machine Learning at SafeX Solutions from August 26, 2026 to October 15, 2026.',
+    skills: ['Machine Learning', 'Remote Collaboration', 'Applied ML'],
+    file: '/certificates/safex solution.pdf',
+    url: 'https://www.safexsolutions.com'
+  },
+  {
+    id: 'progree-machine-learning-internship',
+    title: 'Machine Learning Internship Certificate of Completion',
+    issuer: 'Progree',
+    category: 'Internship',
+    date: 'Aug 5, 2026',
+    credentialId: 'PG-B2-0134',
+    summary:
+      'Completed a one-month virtual internship in Machine Learning at Progree (Student ID: B2/944) from July 5, 2026 to August 5, 2026.',
+    skills: ['Machine Learning', 'Data Analysis', 'Model Development'],
+    file: '/certificates/progree completion.pdf',
+    url: ''
+  },
+  {
+    id: 'progree-letter-of-recommendation-ml',
+    title: 'Letter of Recommendation: Machine Learning Internship',
+    issuer: 'Progree',
+    category: 'Internship',
+    date: 'Aug 5, 2026',
+    credentialId: 'B2/944',
+    summary:
+      'Received an official Letter of Recommendation from Progree recognizing analytical skills, productivity, and teamwork during the one-month Machine Learning Virtual Internship.',
+    skills: ['Machine Learning', 'Analytical Skills', 'Team Collaboration'],
+    file: '/certificates/progree recommendation.pdf',
+    url: ''
   }
 ];
 

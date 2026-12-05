@@ -67,23 +67,23 @@ export default function Resume() {
                 </h3>
                 <div className="resume-item">
                   <div className="resume-item-top">
-                    <strong>BSc in Computer Engineering</strong>
-                    <span className="resume-item-date"><Calendar size={13} /> 2023 – 2027</span>
+                    <strong>BSc Computer System Engineering</strong>
+                    <span className="resume-item-date"><Calendar size={13} /> 10/2023 – 10/2027</span>
                   </div>
-                  <p className="resume-item-sub">Bahauddin Zakariya University (BZU), Multan, Pakistan</p>
+                  <p className="resume-item-sub">Bahauddin Zakariya University Multan, Pakistan</p>
                   <p className="resume-item-desc">
-                    Coursework: Data Structures &amp; Algorithms, Object-Oriented Programming, Machine Learning Fundamentals, Database Systems, Linear Algebra, Probability &amp; Statistics, Discrete Mathematics.
+                    Studying computer engineering, software development, machine learning, data analysis, and web technologies, with a focus on building practical solutions and solving real-world technical problems.
                   </p>
                 </div>
 
                 <div className="resume-item">
                   <div className="resume-item-top">
-                    <strong>FSc Pre-Engineering</strong>
-                    <span className="resume-item-date"><Calendar size={13} /> 2021 – 2023</span>
+                    <strong>FSC Pre Engineering</strong>
+                    <span className="resume-item-date"><Calendar size={13} /> 06/2021 – 09/2023</span>
                   </div>
-                  <p className="resume-item-sub">Oxford Public College</p>
+                  <p className="resume-item-sub">Oxford Public College (TSD Darra Kohat), FR Kohat</p>
                   <p className="resume-item-desc">
-                    Rigorous grounding in higher mathematics, physics, and analytical problem-solving.
+                    Built a strong foundation in mathematics, physics, and analytical problem-solving skills essential for engineering studies.
                   </p>
                 </div>
               </section>
@@ -95,24 +95,48 @@ export default function Resume() {
                 </h3>
                 <div className="resume-skills-grid">
                   <div>
-                    <strong>Machine Learning &amp; AI:</strong>
-                    <span>Scikit-learn, TensorFlow, Keras, CNNs, Feature Engineering, Hyperparameter Tuning, Supervised/Unsupervised Learning.</span>
+                    <strong>Programming Languages:</strong>
+                    <span>Python, C, C++, JavaScript</span>
+                  </div>
+                  <div>
+                    <strong>Machine Learning:</strong>
+                    <span>Supervised Learning, Classification, Regression, Random Forest, Logistic Regression, Model Evaluation</span>
+                  </div>
+                  <div>
+                    <strong>Deep Learning:</strong>
+                    <span>TensorFlow, Keras, PyTorch, CNNs</span>
+                  </div>
+                  <div>
+                    <strong>Data Science &amp; Analytics:</strong>
+                    <span>NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn</span>
                   </div>
                   <div>
                     <strong>Computer Vision:</strong>
-                    <span>OpenCV, Face Recognition, Image Filtering, Contour Segmentation, Object Detection pipelines.</span>
+                    <span>OpenCV, YOLO11, Face Recognition, Image Processing</span>
                   </div>
                   <div>
-                    <strong>Backend &amp; APIs:</strong>
-                    <span>Python, FastAPI, Flask, RESTful APIs, Pydantic, Joblib, Supabase, SQL.</span>
+                    <strong>Generative AI:</strong>
+                    <span>LLMs, Google Gemini API, LangChain, LangGraph, Ollama, Prompt Engineering</span>
                   </div>
                   <div>
-                    <strong>Frontend &amp; UI:</strong>
-                    <span>React 18, JavaScript (ES6+), HTML5, CSS3, Responsive Design, Vite, Glassmorphism, UI/UX Design.</span>
+                    <strong>Web Development:</strong>
+                    <span>HTML, CSS, JavaScript, React</span>
                   </div>
                   <div>
-                    <strong>Tools &amp; Workflow:</strong>
-                    <span>Git, GitHub, VS Code, Jupyter Notebooks, Google Colab, Figma, Canva.</span>
+                    <strong>Backend &amp; Mobile:</strong>
+                    <span>Python, FastAPI, Flask, REST APIs, Flutter, Dart</span>
+                  </div>
+                  <div>
+                    <strong>Databases:</strong>
+                    <span>Supabase, SQL</span>
+                  </div>
+                  <div>
+                    <strong>Tools &amp; Platforms:</strong>
+                    <span>Git, GitHub, VS Code, PyCharm, Antigravity, Streamlit, Jupyter Notebook, Google Colab</span>
+                  </div>
+                  <div>
+                    <strong>Core Skills:</strong>
+                    <span>Data Preprocessing, Feature Engineering, Model Training, Model Deployment, Problem Solving, Algorithmic Thinking</span>
                   </div>
                 </div>
               </section>
@@ -123,7 +147,7 @@ export default function Resume() {
                   Languages
                 </h3>
                 <p className="resume-text">
-                  English (Professional Working) • Urdu (Native) • Pashto (Native) • Turkish (Conversational)
+                  English • Pashto • Urdu
                 </p>
               </section>
             </aside>
@@ -136,25 +160,36 @@ export default function Resume() {
                   <Code size={18} /> Professional Summary
                 </h3>
                 <p className="resume-text">
-                  Computer Engineering undergraduate at Bahauddin Zakariya University (2023–2027) with a dedicated focus on Machine Learning, Deep Learning, Computer Vision, and full-stack software development. Proven track record of architecting end-to-end predictive systems, multi-sensor failure forecasting pipelines, and computer vision attendance applications. Passionate about translating complex data into reliable, scalable, and human-centric software.
+                  Motivated Computer Systems Engineering undergraduate specializing in Machine Learning, Artificial Intelligence, Deep Learning, and Computer Vision. Experienced in developing predictive models, CNN-based applications, YOLO11 object detection systems, AI-powered applications, and full-stack web solutions. Skilled in Python, Scikit-learn, TensorFlow/Keras, PyTorch, FastAPI, React, Pandas, NumPy, and Git/GitHub. Passionate about building intelligent, practical solutions and applying emerging AI technologies to real-world challenges.
                 </p>
               </section>
 
               {/* Experience */}
               <section className="resume-section">
                 <h3 className="resume-heading">
-                  <Briefcase size={18} /> Experience &amp; Practical Projects
+                  <Briefcase size={18} /> Professional Experience
                 </h3>
                 <div className="resume-item">
                   <div className="resume-item-top">
-                    <strong>Machine Learning &amp; AI Developer (Independent)</strong>
+                    <strong>Machine Learning, AI &amp; Full-Stack Engineering</strong>
                     <span className="resume-item-date"><Calendar size={13} /> Ongoing</span>
                   </div>
                   <ul className="resume-bullets">
-                    <li>Designed and deployed AutoGuard AI, achieving 94.6% failure prediction accuracy on multi-sensor telemetry using Random Forest and FastAPI.</li>
-                    <li>Created real-time biometric attendance application with OpenCV and Supabase cloud synchronization for instant student verification.</li>
-                    <li>Engineered regularized housing price prediction model (Ridge regression) yielding an R² score of 0.887 on cross-validation splits.</li>
-                    <li>Trained deep CNN model for multi-digit handwritten sequence recognition achieving 99.1% test classification accuracy.</li>
+                    <li>
+                      <strong>Machine Learning &amp; Deep Learning:</strong> Developed end-to-end Machine Learning and Deep Learning solutions using Python, Scikit-learn, TensorFlow/Keras, Pandas, and NumPy. Implemented Logistic Regression for heart disease prediction, Ridge Regression for house price prediction, Random Forest for predictive maintenance, and CNN architectures for handwritten digit recognition (99.25% MNIST test accuracy). Experienced in data preprocessing, feature engineering, model training, and performance evaluation.
+                    </li>
+                    <li>
+                      <strong>Computer Vision &amp; AI:</strong> Implemented real-time object detection using YOLO11m in SafePath AI for identifying pedestrians, vehicles, and environmental obstacles. Developed facial recognition and attendance tracking using OpenCV, Face Recognition, and NumPy. Experienced in image processing, face encoding, object detection, and AI-powered visual analysis.
+                    </li>
+                    <li>
+                      <strong>Generative AI &amp; AI Agents:</strong> Developed AI-powered applications and intelligent assistants using Google Gemini API, LangChain, LangGraph, and Ollama. Experienced in Large Language Models (LLMs), prompt engineering, conversational AI, and agent-based workflows.
+                    </li>
+                    <li>
+                      <strong>Full-Stack &amp; API Development:</strong> Developed responsive web applications and interactive dashboards using React, JavaScript, HTML, and CSS. Built and integrated REST APIs and machine learning backends using FastAPI and Flask. Experienced in connecting AI/ML models with web and mobile applications.
+                    </li>
+                    <li>
+                      <strong>Tools &amp; Deployment:</strong> Experienced with Git, GitHub, Supabase, Streamlit, Joblib, Render, Netlify, Flutter, and Dart for version control, database integration, application development, and deployment.
+                    </li>
                   </ul>
                 </div>
               </section>
